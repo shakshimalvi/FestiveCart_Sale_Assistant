@@ -41,29 +41,21 @@ FestiveCart_Sale_Assistant/
 │   ├── api.py
 │   ├── inference_gateway.py
 │   ├── llm_client.py
-│   ├── model_router.py
-│   ├── routing.py
-│   ├── mock_tools.py
-│   ├── cache.py
-│   ├── rule_responses.py
 │   ├── rate_limiter.py
 │   ├── priority_queue.py
-│   ├── guest_waiting.py
-│   ├── retry_handler.py
-│   ├── token_counter.py
-│   ├── cost_tracker.py
-│   ├── load_simulator.py
-│   └── generate_report.py
+│   ├── routing.py
+│   └── other Python modules
 │
 ├── dashboard/
 │   ├── app.py
 │   └── chatbot.py
 │
 ├── reports/
-├── .env
+│
 ├── .gitignore
+├── README.md
 ├── requirements.txt
-└── README.md
+└── .env  # Create locally; never commit to GitHub
 ```
 
 ## ⚙️ Key Features
