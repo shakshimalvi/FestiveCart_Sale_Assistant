@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+streamlit
+fastapi
+uvicorn
+pydantic
+requests
+tiktoken
+openai
+python-dotenv
