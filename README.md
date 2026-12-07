@@ -213,6 +213,13 @@ Example request:
   "cart_id": "CART001",
   "coupon_code": "EXPIRED20"
 }
+
+## Environment Variables
+
+Create a `.env` file in the project root directory:
+
+```env
+NVIDIA_API_KEY=your_nvidia_api_key
 ```
 
 ## 🧪 Testing
